@@ -34,12 +34,12 @@ My Syncfusion PDF Viewer shows a license banner even though I registered the key
 
 Most failed licensing fixes change the wrong layer. A new key does not fix a banner caused by a duplicate `ej2-base` package, a demo service URL, or registration that runs after components render. The skill follows a fixed order so it confirms the root cause before changing any files:
 
-1. **Capture the message**: The agent runs your application, opens pages that render Syncfusion components, and reads the exact banner or watermark text.
-2. **Scan the project**: The skill inspects your repository for known causes such as duplicate `ej2-base` copies, late registration, registration in the wrong file, demo service URLs, or global key overrides.
-3. **Validate the key**: The skill checks your license key and reports whether it is valid, expired, invalid, or for a different version. If the key itself is the problem, the agent stops so you can generate the correct key in your Syncfusion account.
-4. **Report and fix**: When the key is valid, the agent lists each finding in order of severity and proposes fixes. It edits your files only after you approve, then re-runs the scanner.
-5. **Verify the fix**: The agent re-runs the application to confirm the original banner or watermark no longer appears.
-6. **Support handover**: If the issue persists after a full pass, the agent generates a key-free support bundle you can send to Syncfusion support.
+1. **Capture the message**: Runs your application, opens pages that render Syncfusion components, and reads the exact banner or watermark text.
+2. **Scan the project**:  Inspects your repository for known causes such as duplicate ej2-base copies, late registration, registration in the wrong file, demo service URLs, or global key overrides.
+3. **Validate the key**: Checks your license key and reports whether it is valid, expired, invalid, or for a different version. If the key itself is the problem, it stops so you can generate the correct key in your Syncfusion account.
+4. **Report and fix**:  When the key is valid, lists each finding in order of severity and proposes fixes. Edits your files only after you approve, then re-checks the project.
+5. **Verify the fix**: Re-runs the application to confirm the original banner or watermark no longer appears.
+6. **Support handover**: If the issue persists after a full pass, generates a key-free support bundle you can send to Syncfusion support.
 
 ## Supported platforms
 
