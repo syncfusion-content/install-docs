@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Diagnose Licensing Issues with Syncfusion License Doctor Skill | Syncfusion
-description: Learn how to install and use the syncfusion-license-doctor agent skill to diagnose and fix Syncfusion licensing banners, watermarks, and key registration errors.
+title: Troubleshoot Syncfusion Licensing Issues with License Doctor | Syncfusion
+description: Learn how to install and use the Syncfusion License Doctor skill to troubleshoot licensing banners, watermarks, and license key registration issues.
 platform: common
 control: Essential Studio
 documentation: ug
