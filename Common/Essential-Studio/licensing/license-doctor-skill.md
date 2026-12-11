@@ -24,6 +24,7 @@ Run the following command in your project workspace to add the skill:
 {% highlight bash tabtitle="bash" %}
 npx skills add https://github.com/syncfusion/license-doctor-skill.git
 {% endhighlight %}
+{% endtabs %}
 
 After installation, describe the licensing issue to your agent in plain text:
 
