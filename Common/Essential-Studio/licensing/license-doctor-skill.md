@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Troubleshoot Syncfusion Licensing Issues with License Doctor | Syncfusion
+title: Troubleshoot Licensing Issues with License Doctor | Syncfusion
 description: Learn how to install and use the Syncfusion License Doctor skill to troubleshoot licensing banners, watermarks, and license key registration issues.
 platform: common
 control: Essential Studio
