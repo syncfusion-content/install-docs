@@ -20,15 +20,18 @@ The `syncfusion-license-doctor` skill helps an AI coding agent diagnose Syncfusi
 
 Run the following command in your project workspace to add the skill:
 
-```bash
+{% tabs %}
+{% highlight bash tabtitle="bash" %}
 npx skills add https://github.com/syncfusion/license-doctor-skill.git
-```
+{% endhighlight %}
 
 After installation, describe the licensing issue to your agent in plain text:
 
-```text
+{% promptcards %}
+{% promptcard Troubleshoot Syncfusion License Issues %}
 My Syncfusion PDF Viewer shows a license banner even though I registered the key.
-```
+{% endpromptcard %}
+{% endpromptcards %}
 
 ## How the skill diagnoses issues
 
