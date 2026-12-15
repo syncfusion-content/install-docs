@@ -1,29 +1,77 @@
 ---
 layout: post
 title: Syncfusion CLI | Syncfusion
-description: Learn how to install and use the Syncfusion CLI to create, configure, and manage Syncfusion projects.
+description: Learn how to install and use the Syncfusion CLI and Syncfusion .NET CLI for supported web and .NET platforms.
 platform: common
 control: Essential Studio
 documentation: ug
-keywords: Syncfusion CLI, sf, project creation, React, Angular, Vue, TypeScript
+keywords: Syncfusion CLI, sf, sfdotnet, project creation, React, Angular, Vue, TypeScript, .NET MAUI, Blazor, WPF, WinForms, WinUI
 ---
 
 # Syncfusion CLI
 
-The Syncfusion<sup style="font-size:70%">&reg;</sup> CLI is a command-line tool for creating and managing projects with Syncfusion<sup style="font-size:70%">&reg;</sup> components.
+Syncfusion<sup style="font-size:70%">&reg;</sup> provides two command-line tools:
 
-The CLI supports React, Angular, Vue, and TypeScript projects. It can create projects, add components, switch themes, configure MCP, install component skills, show project information, manage licenses, and check for CLI updates.
+- `sf` creates and manages React, Angular, Vue, and standalone TypeScript projects.
+- `sfdotnet` creates and manages .NET MAUI, Blazor, WPF, Windows Forms, and WinUI 3 projects.
+
+Both tools support interactive workflows and direct commands. Use interactive mode to explore the available actions. Use direct commands in scripts, CI jobs, and repeatable setup procedures.
+
+This page explains the shared concepts, installation, commands, and workflows for both tools. Use the platform-specific guides linked below for project templates, supported options, component APIs, and platform prerequisites.
+
+## Choose a CLI
+
+| CLI | Command | Supported platforms |
+| --- | --- | --- |
+| Syncfusion CLI | `sf` | React, Angular, Vue, and standalone TypeScript |
+| Syncfusion .NET CLI | `sfdotnet` | .NET MAUI, Blazor, WPF, Windows Forms, and WinUI 3 |
+
+The tools have separate package names and command names. Do not use `sf` commands for .NET projects or `sfdotnet` commands for JavaScript projects.
+
+## Common capabilities
+
+| Capability | `sf` | `sfdotnet` |
+| --- | --- | --- |
+| Create a project | Yes | Yes |
+| Add a component or package | Yes | Yes |
+| Apply a theme | Yes | Platform-specific |
+| Configure MCP | Yes | Yes |
+| Install component Skills | Yes | Yes |
+| Activate a license | Yes | Yes |
+| View license information | Yes | Yes |
+| Show project or CLI information | Yes | Yes |
+| Interactive mode | Yes | Yes |
+| Direct command mode | Yes | Yes |
 
 ## Prerequisites
 
-Install the following tools before using the CLI:
+### For `sf`
 
-* Node.js 22.12 or later
-* npm
+Install the following:
 
-## Install the CLI
+- Node.js 22.12 or later.
+- npm.
 
-Install the CLI globally from npm:
+Node.js 24 LTS is recommended.
+
+### For `sfdotnet`
+
+Install a compatible .NET SDK and the SDK or build tools required by your target platform.
+
+The platform guides contain the exact project prerequisites:
+
+- .NET MAUI projects require the MAUI workload and supported target framework.
+- Blazor projects require the installed Microsoft Blazor templates and a compatible .NET SDK.
+- WPF and Windows Forms projects require a supported Windows development environment.
+- WinUI 3 projects require the Windows App SDK prerequisites.
+
+MCP setup requires .NET SDK 8 or later. Component Skills installation requires Node.js 22.20 or later.
+
+## Install the CLIs
+
+### Install `sf`
+
+Install the JavaScript CLI globally:
 
 ```bash
 npm install -g @syncfusion/syncfusion-cli
@@ -35,56 +83,183 @@ Verify the installation:
 sf --version
 ```
 
-View the available commands:
+View the command help:
 
 ```bash
 sf --help
 ```
 
-## Start the CLI
+### Install `sfdotnet`
 
-Run the CLI without a command to open interactive mode:
+Install the .NET CLI as a global .NET tool:
+
+```bash
+dotnet tool install -g Syncfusion.DotNet.Cli
+```
+
+Verify the installation:
+
+```bash
+sfdotnet --version
+```
+
+View the command map:
+
+```bash
+sfdotnet help
+```
+
+### Update an installed CLI
+
+Use npm to update `sf`:
+
+```bash
+npm install -g @syncfusion/syncfusion-cli
+```
+
+Use the .NET tool update command for `sfdotnet`:
+
+```bash
+dotnet tool update -g Syncfusion.DotNet.Cli
+```
+
+Run the version command after updating.
+
+## Interactive and direct command workflows
+
+Run a CLI without a command to open its interactive menu:
 
 ```bash
 sf
 ```
 
-Interactive mode guides you through project creation and other common actions. It also provides access to component, theme, MCP, skills, license, information, and upgrade workflows.
+```bash
+sfdotnet
+```
 
-Use `sf help` to show the command help from a command prompt.
+Interactive mode is useful when you want to select a platform, project type, component, theme, or other option from a prompt.
 
-## Create a project
+Use direct commands when:
 
-Use `sf new` with the project name and required options:
+- The required values are already known.
+- The command must run without prompts.
+- The setup is repeated in scripts or CI.
+- The command is stored in a README or build pipeline.
+
+For example, use `--yes` with `sf` to skip prompts and use defaults:
+
+```bash
+sf new my-app --framework react --yes
+```
+
+Use `--no-interactive` with `sfdotnet` to prevent prompts:
+
+```bash
+sfdotnet new maui --name MyMauiApp --control datagrid --no-interactive
+```
+
+If a required value is missing in non-interactive mode, the CLI reports an error instead of prompting.
+
+## Use the `sf` CLI
+
+The `sf` CLI supports React, Angular, Vue, and standalone TypeScript projects.
+
+### Create a project
+
+The general project command is:
 
 ```bash
 sf new <app-name> --framework <framework> [options]
 ```
 
-For example, create a React Vite project with a Grid template:
+Create a React Vite project with a Grid template:
 
 ```bash
 sf new my-react-app --framework react --project-type vite --type ts --template grid --theme material3 --styling css
 ```
 
-The following framework and project types are supported:
+Create a Vue project with defaults:
+
+```bash
+sf new my-vue-app --framework vue
+```
+
+Create an Angular project and skip prompts:
+
+```bash
+sf new my-angular-app --framework angular --yes
+```
+
+Create a standalone TypeScript project:
+
+```bash
+sf new my-typescript-app --framework typescript
+```
+
+### Supported project types
 
 | Framework | Project type | Language |
 | --- | --- | --- |
-| `react` | `vite` or `nextjs` | JavaScript or TypeScript |
-| `angular` | Not applicable | TypeScript |
-| `vue` | Not applicable | JavaScript or TypeScript |
-| `typescript` | Vite | TypeScript |
+| React | `vite` or `nextjs` | JavaScript or TypeScript |
+| Angular | Not applicable | TypeScript |
+| Vue | Not applicable | JavaScript or TypeScript |
+| Standalone TypeScript | `vite` | TypeScript |
 
-The CLI uses the following defaults when options are omitted:
+The `--project-type` option is supported only for React projects.
+
+### Project creation options
+
+| Option | Description |
+| --- | --- |
+| `--appname <appName>` | Sets the application name. |
+| `--framework <framework>` | Sets `react`, `angular`, `vue`, or `typescript`. |
+| `--project-type <projectType>` | Sets the React project type to `vite` or `nextjs`. |
+| `--type <type>` | Sets the language to `js` or `ts`. |
+| `--ts` | Uses TypeScript. |
+| `--js` | Uses JavaScript. |
+| `--template <template>` | Selects a starter template. |
+| `--theme <theme>` | Selects a theme. |
+| `--styling <styling>` | Selects `css` or `scss`. |
+| `--mcp <editor>` | Configures MCP for an editor. |
+| `--no-mcp` | Disables MCP configuration. |
+| `--skills` | Installs component Skills. |
+| `--no-skills` | Disables component Skills installation. |
+| `--start` | Installs dependencies and starts the development server. |
+| `--no-start` | Skips dependency installation and server startup. |
+| `-y, --yes` | Uses defaults and skips prompts. |
+
+Supported templates:
+
+- `empty`
+- `grid`
+- `chart`
+- `scheduler`
+- `gantt`
+- `file-manager`
+- `diagram`
+- `rich-text-editor`
+- `pdf-viewer`
+- `docx-editor`
+- `spreadsheet-editor`
+
+Supported themes:
+
+- `material3`
+- `fluent2`
+- `bootstrap5.3`
+- `tailwind3`
+
+### Project creation defaults
 
 | Setting | Non-interactive default | Interactive default |
 | --- | --- | --- |
 | Framework | `react` | `react` |
 | React project type | `vite` | `vite` |
-| React language | JavaScript | TypeScript |
+| React Vite language | JavaScript | TypeScript |
+| React Next.js language | TypeScript | TypeScript |
 | Vue language | JavaScript | TypeScript |
 | Angular language | TypeScript | TypeScript |
+| Standalone TypeScript language | TypeScript | TypeScript |
 | Template | `empty` | `empty` |
 | Theme | `material3` | `material3` |
 | Styling | `css` | `css` |
@@ -92,50 +267,21 @@ The CLI uses the following defaults when options are omitted:
 | Skills | Disabled | Disabled |
 | Install and start | Disabled | Prompted |
 
-Use `--yes` to skip prompts and use the non-interactive defaults:
-
-```bash
-sf new my-app --framework react --yes
-```
-
-Use `--start` to install dependencies and start the development server after project creation:
+Use `--start` to install dependencies and start the development server:
 
 ```bash
 sf new my-app --framework react --template grid --start
 ```
 
-Use `--no-start` to skip dependency installation and the development server:
+Use `--no-start` to create the project without installing dependencies or starting the server:
 
 ```bash
 sf new my-app --framework react --no-start
 ```
 
-### Project creation options
+### Add a component to an existing project
 
-| Option | Description | Supported values |
-| --- | --- | --- |
-| `--appname <appName>` | Sets the application name as a flag. | Any valid application name |
-| `--framework <framework>` | Sets the framework. | `react`, `angular`, `vue`, `typescript` |
-| `--project-type <projectType>` | Sets the React project type. | `vite`, `nextjs` |
-| `--type <type>` | Sets the project language. | `js`, `ts` |
-| `--ts` | Uses TypeScript. | No value |
-| `--js` | Uses JavaScript. | No value |
-| `--template <template>` | Sets the starter template. | `empty`, `grid`, `chart`, `scheduler`, `gantt`, `file-manager`, `diagram`, `rich-text-editor`, `pdf-viewer`, `docx-editor`, `spreadsheet-editor` |
-| `--theme <theme>` | Sets the Syncfusion theme. | `material3`, `fluent2`, `bootstrap5.3`, `tailwind3` |
-| `--styling <styling>` | Sets the stylesheet format. | `css`, `scss` |
-| `--mcp <editor>` | Configures MCP for an editor. | `all`, `vs-code`, `code-studio`, `cursor`, `jetbrains` |
-| `--no-mcp` | Disables MCP configuration. | No value |
-| `--skills` | Installs component skills. | No value |
-| `--no-skills` | Disables component skill installation. | No value |
-| `--start` | Installs dependencies and starts the development server. | No value |
-| `--no-start` | Skips dependency installation and server startup. | No value |
-| `-y, --yes` | Skips prompts and uses defaults. | No value |
-
-The `--project-type` option is supported only for React projects.
-
-## Add a component
-
-Run `sf add` from the project folder to add a component to an existing Syncfusion project:
+Run `sf add` from the project folder:
 
 ```bash
 sf add <component>
@@ -147,24 +293,24 @@ For example:
 sf add grid
 ```
 
-The following components are supported:
+Supported components:
 
-* `grid`
-* `chart`
-* `scheduler`
-* `gantt`
-* `file-manager`
-* `diagram`
-* `rich-text-editor`
-* `pdf-viewer`
-* `docx-editor`
-* `spreadsheet-editor`
+- `grid`
+- `chart`
+- `scheduler`
+- `gantt`
+- `file-manager`
+- `diagram`
+- `rich-text-editor`
+- `pdf-viewer`
+- `docx-editor`
+- `spreadsheet-editor`
 
 If the component is omitted, the CLI prompts you to select one.
 
-The CLI detects the framework, language, styling, theme, and components from `syncfusion.config.json`. If the file is not present, it attempts to detect the project from the package and source files.
+The CLI detects the framework and project settings from `syncfusion.config.json`. If the file is not present, it attempts to detect the project from the installed Syncfusion packages and source files.
 
-## Switch a theme
+### Switch a theme
 
 Run `sf theme switch` from the project folder:
 
@@ -178,23 +324,11 @@ For example:
 sf theme switch tailwind3
 ```
 
-Supported themes are `material3`, `fluent2`, `bootstrap5.3`, and `tailwind3`.
-
 If the theme is omitted, the CLI prompts you to select one.
 
-## Show project information
+### Configure MCP
 
-Run `sf info` from the project folder:
-
-```bash
-sf info
-```
-
-The command displays the CLI version, Node.js and npm versions, detected project settings, Syncfusion packages, and the latest Syncfusion package version.
-
-## Configure MCP
-
-Run `sf mcp init` from the project folder to configure the Syncfusion MCP server:
+Run `sf mcp init` from the project folder:
 
 ```bash
 sf mcp init <editor>
@@ -206,18 +340,17 @@ For example:
 sf mcp init vs-code
 ```
 
-Supported editor values are `all`, `vs-code`, `code-studio`, `cursor`, and `jetbrains`. If the editor is omitted, the CLI prompts you to select one.
+Supported editor values:
+
+- `all`
+- `vs-code`
+- `code-studio`
+- `cursor`
+- `jetbrains`
 
 The CLI creates the MCP configuration for the detected framework. Add your Syncfusion API key to the generated configuration before starting the MCP server.
 
-For editor setup and MCP capabilities, see the platform-specific MCP documentation:
-
-* [React MCP server](https://ej2.syncfusion.com/react/documentation/mcp)
-* [Angular MCP server](https://ej2.syncfusion.com/angular/documentation/mcp)
-* [Vue MCP server](https://ej2.syncfusion.com/vue/documentation/mcp)
-* [TypeScript MCP server](https://ej2.syncfusion.com/documentation/mcp)
-
-## Install component skills
+### Install component Skills
 
 Run `sf skills install` from the project folder:
 
@@ -225,48 +358,49 @@ Run `sf skills install` from the project folder:
 sf skills install
 ```
 
-The CLI prompts you to install all skills or select skills for the detected framework.
+The CLI prompts you to install all Skills or select Skills for the detected framework.
 
-## Manage licenses
+### Show project information
 
-Run `sf license` to open the interactive license and account menu:
+Run `sf info` from the project folder:
+
+```bash
+sf info
+```
+
+The command displays the CLI version, Node.js and npm versions, detected project settings, Syncfusion packages, and the latest available package version.
+
+### Manage licenses
+
+Open the interactive license menu:
 
 ```bash
 sf license
 ```
 
-The menu provides the following actions:
+The menu includes license activation, cached license viewing, sign-in, and sign-out.
 
-* Activate a license.
-* View cached license information.
-* Sign in to Syncfusion.
-* Sign out of Syncfusion.
-
-You can also run each action directly.
-
-### Activate a license
-
-Sign in, download the licenses for the detected packages, and activate the project:
+Activate the license for the detected project:
 
 ```bash
 sf license activate
 ```
 
-The command writes the activation key to `syncfusion-license.txt` and license metadata to `.syncfusion/license-meta.json`. The CLI adds both entries to `.gitignore`.
+The command writes the activation key to `syncfusion-license.txt` and license metadata to `.syncfusion/license-meta.json`. It also adds both entries to `.gitignore`.
 
-Use `-y` or `--yes` to automatically confirm prompts, such as trial setup:
+Use `--yes` to confirm prompts automatically:
 
 ```bash
 sf license activate --yes
 ```
 
-Use `--file` to activate from `syncfusion-license.txt` in the current project folder:
+Activate from `syncfusion-license.txt` in the current project folder:
 
 ```bash
 sf license activate --file
 ```
 
-Use `--file` with an absolute path to activate from a custom license file:
+Activate from a custom absolute path:
 
 ```bash
 sf license activate --file "D:\license.txt"
@@ -274,23 +408,18 @@ sf license activate --file "D:\license.txt"
 
 The `--file` option skips sign-in and license download.
 
-Use `--json` to print a structured activation result:
-
-```bash
-sf license activate --json
-```
-
-### View cached licenses
-
-View the license metadata stored in the project:
+View cached license information without a network request:
 
 ```bash
 sf license view
 ```
 
-This command reads local files only and does not make a network request. Use `--json` to print a structured result.
+Use `--json` to print structured output:
 
-### Sign in and sign out
+```bash
+sf license activate --json
+sf license view --json
+```
 
 Sign in through the default browser:
 
@@ -298,13 +427,13 @@ Sign in through the default browser:
 sf login
 ```
 
-Clear the local session and Syncfusion SSO browser session:
+Sign out and clear the local session:
 
 ```bash
 sf logout
 ```
 
-## Check for CLI updates
+### Check for updates
 
 Check npm for a newer CLI version:
 
@@ -314,21 +443,303 @@ sf upgrade
 
 The command prints the install command for the latest version. It does not update the CLI automatically.
 
-## Platform-specific documentation
+## Use the `sfdotnet` CLI
 
-The common CLI article explains shared commands and options. Use the platform-specific documentation for framework setup, component configuration, and component APIs:
+The `sfdotnet` CLI supports .NET MAUI, Blazor, WPF, Windows Forms, and WinUI 3 projects.
 
-* [React Vite getting started](https://ej2.syncfusion.com/react/documentation/getting-started/vite)
-* [React Next.js getting started](https://ej2.syncfusion.com/react/documentation/getting-started/nextjs)
-* [Angular getting started](https://ej2.syncfusion.com/angular/documentation/getting-started/angular-cli)
-* [Vue getting started](https://ej2.syncfusion.com/vue/documentation/getting-started/vue-3-js-composition)
-* [TypeScript getting started](https://ej2.syncfusion.com/documentation/getting-started/quick-start)
+### Create a project
+
+The general project command is:
+
+```bash
+sfdotnet new <platform> --name <name> [options]
+```
+
+Create a .NET MAUI project:
+
+```bash
+sfdotnet new maui --name MyMauiApp
+```
+
+Create a MAUI project with a DataGrid sample:
+
+```bash
+sfdotnet new maui --name MyMauiApp --control datagrid
+```
+
+Create a Blazor Web App:
+
+```bash
+sfdotnet new blazor --name MyBlazorApp --render-mode server
+```
+
+Create a standalone Blazor WebAssembly project:
+
+```bash
+sfdotnet new blazor --name MyBlazorApp --app-type webassembly-standalone --control grid charts
+```
+
+Create a WPF project:
+
+```bash
+sfdotnet new wpf --name MyWpfApp --target-framework net10.0 --control chart datagrid
+```
+
+Create a Windows Forms project:
+
+```bash
+sfdotnet new winforms --name MyWinFormsApp --target-framework net10.0 --control chart
+```
+
+Create a WinUI 3 project:
+
+```bash
+sfdotnet new winui --name MyWinUIApp --target-framework net10.0 --control datagrid
+```
+
+The platform-specific guide provides the supported project types, target frameworks, languages, themes, control aliases, and templates.
+
+### Platform-specific project behavior
+
+| Platform | Project behavior |
+| --- | --- |
+| .NET MAUI | Creates MAUI projects and supports control samples. |
+| Blazor | Supports Blazor Web App and standalone WebAssembly projects. |
+| WPF | Supports C# and Visual Basic projects. |
+| Windows Forms | Supports C# and Visual Basic projects. |
+| WinUI 3 | Supports C# projects. |
+
+Blazor project types include `web-app` and `webassembly-standalone`. Blazor Web App render modes include `server`, `webassembly`, and `auto`.
+
+### Generate desktop project files without a build
+
+On Linux or macOS, use `--post-action generate --no-restore` when only project files are needed:
+
+```bash
+sfdotnet new wpf --name MyWpfApp --post-action generate --no-restore
+```
+
+The command generates project files without requiring Windows desktop build tools. Building and running the application still requires a supported Windows environment.
+
+On Windows, omit `--post-action generate` for the normal project creation flow, or specify:
+
+```bash
+sfdotnet new wpf --name MyWpfApp --post-action build
+```
+
+### Add or update packages
+
+Add a package to an existing project:
+
+```bash
+sfdotnet add <platform> <package> --path <project>
+```
+
+For example:
+
+```bash
+sfdotnet add wpf chart --path ./MyWpfApp
+```
+
+Update a package:
+
+```bash
+sfdotnet update <platform> <package> --path <project>
+```
+
+Package operations manage NuGet references. Control sample generation is selected separately through project creation or the supported control workflow.
+
+Package removal is temporarily unavailable in the current CLI.
+
+### Discover packages
+
+List available packages:
+
+```bash
+sfdotnet list <platform> packages
+```
+
+List packages installed in a project:
+
+```bash
+sfdotnet list <platform> installed --path <project>
+```
+
+Search the package catalog:
+
+```bash
+sfdotnet search <platform> <text>
+```
+
+The CLI accepts package aliases and exact Syncfusion package IDs.
+
+### Configure MCP
+
+Run MCP setup for a platform:
+
+```bash
+sfdotnet mcp init <platform>
+```
+
+For example:
+
+```bash
+sfdotnet mcp init maui --client vscode --key-file "D:\syncfusion-api-key.txt"
+```
+
+Supported client values:
+
+- `vscode`
+- `cursor`
+- `codestudio`
+- `claude-code`
+
+MCP setup requires a separate API-key file outside the workspace. The API key is not the product license key and is not the account session created by `sfdotnet login`.
+
+### Install component Skills
+
+Run Skills installation for a platform:
+
+```bash
+sfdotnet skills install <platform>
+```
+
+For example:
+
+```bash
+sfdotnet skills install maui
+```
+
+Use `--agent`, `--skill`, `--all`, `--global`, `--yes`, or `--list` for direct command control.
+
+### Manage licenses
+
+Sign in through the browser:
+
+```bash
+sfdotnet login
+```
+
+Activate the license for the packages used by the current project:
+
+```bash
+sfdotnet license activate
+```
+
+The command detects the project platform and package versions, downloads the applicable license, and registers it in the platform-specific startup file.
+
+Activate from an existing key file:
+
+```bash
+sfdotnet license activate --file
+```
+
+Activate from a custom absolute path:
+
+```bash
+sfdotnet license activate --file "D:\license.txt"
+```
+
+View locally cached license information:
+
+```bash
+sfdotnet license view
+```
+
+Sign out:
+
+```bash
+sfdotnet logout
+```
+
+### Show CLI and platform information
+
+Show CLI information:
+
+```bash
+sfdotnet info
+```
+
+Show platform-specific command help:
+
+```bash
+sfdotnet help maui
+sfdotnet help blazor
+sfdotnet help wpf
+sfdotnet help winforms
+sfdotnet help winui
+```
+
+## Platform-specific guides
+
+Use the platform-specific guide for prerequisites, complete command options, control aliases, target frameworks, and project setup:
+
+### JavaScript and web platforms
+
+- [Syncfusion CLI in React](https://ej2.syncfusion.com/react/documentation/common/syncfusion-cli)
+- [Syncfusion CLI in Angular](https://ej2.syncfusion.com/angular/documentation/common/syncfusion-cli)
+- [Syncfusion CLI in Vue](https://ej2.syncfusion.com/vue/documentation/common/syncfusion-cli)
+- [Standalone TypeScript getting started](https://ej2.syncfusion.com/documentation/getting-started/quick-start)
+
+### .NET platforms
+
+- [.NET MAUI CLI guide](https://help.syncfusion.com/maui/dotnet-cli/overview)
+- [Blazor CLI guide](https://blazor.syncfusion.com/documentation/dotnet-cli/overview)
+- [WPF CLI guide](https://help.syncfusion.com/wpf/dotnet-cli/overview)
+- [Windows Forms CLI guide](https://help.syncfusion.com/windowsforms/dotnet-cli/overview)
+- [WinUI 3 CLI guide](https://help.syncfusion.com/winui/dotnet-cli/overview)
 
 ## Troubleshooting
 
-* **No package.json found:** Run project commands from the project folder or a child folder.
-* **No Syncfusion project detected:** Create a project with `sf new`, or run the command in a project that contains Syncfusion packages.
-* **Invalid framework or option:** Run `sf new --help` to view the supported values.
-* **MCP server does not start:** Add the Syncfusion API key to the generated MCP configuration and start the server from your editor.
-* **License activation fails:** Confirm that the project contains Syncfusion packages. For file-based activation, verify that the path is absolute and that the license file exists.
-* **Dependencies are not installed:** Run `npm install` in the project folder, or create the project again with `--start`.
+### `sf` does not detect a project
+
+Run project commands from the project folder or a child folder. Confirm that the project contains a `syncfusion.config.json` file or Syncfusion packages.
+
+### `sf` reports an invalid framework or option
+
+Run `sf new --help` to view the supported values. The `--project-type` option applies only to React projects.
+
+### `sfdotnet` reports an unsupported platform or option
+
+Run `sfdotnet help` for the general command map. Run `sfdotnet help <platform>` for platform-specific options.
+
+### MCP configuration does not connect
+
+Confirm that:
+
+- The API-key file exists outside the workspace.
+- The API key is added to the generated MCP configuration.
+- The MCP server is started from the editor.
+- The required Syncfusion license is active.
+
+### License activation fails
+
+Confirm that the project contains Syncfusion packages. For file-based activation, verify that the path is absolute and that the license file exists.
+
+### Dependencies are not installed
+
+For `sf`, run `npm install` in the project folder, or create the project again with `--start`.
+
+For `sfdotnet`, run the platform-specific restore or build command shown by the CLI.
+
+## Frequently asked questions
+
+### Which CLI should I use?
+
+Use `sf` for React, Angular, Vue, and standalone TypeScript projects. Use `sfdotnet` for .NET MAUI, Blazor, WPF, Windows Forms, and WinUI 3 projects.
+
+### Can I use both CLIs?
+
+Yes. Install both tools if you work with both JavaScript and .NET projects.
+
+### Can I run the CLIs without prompts?
+
+Yes. Use `--yes` with `sf` and `--no-interactive` with `sfdotnet`. Provide all required values in the command.
+
+### Does `sfdotnet` replace `sf`?
+
+No. The tools support separate project ecosystems.
+
+### Can `sfdotnet` remove a package?
+
+Package removal is temporarily unavailable in the current CLI. Use the platform guide for the current package-management workflow.
