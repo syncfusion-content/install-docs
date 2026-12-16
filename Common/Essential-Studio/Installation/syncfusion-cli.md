@@ -31,18 +31,17 @@ Refer to the platform-specific documentation for installation steps, prerequisit
 
 ### JavaScript Platforms (`sf`)
 
-- [Syncfusion CLI in React](https://help.syncfusion.com/react/common/syncfusion-cli)
-- [Syncfusion CLI in Angular](https://help.syncfusion.com/angular/common/syncfusion-cli)
-- [Syncfusion CLI in Vue](https://help.syncfusion.com/vue/common/syncfusion-cli)
-- [Syncfusion CLI in TypeScript](https://help.syncfusion.com/typescript/common/syncfusion-cli)
+- [Syncfusion CLI in React](https://ej2.syncfusion.com/react/documentation/common/syncfusion-cli)
+- [Syncfusion CLI in Angular](https://ej2.syncfusion.com/react/documentation/common/syncfusion-cli)
+- [Syncfusion CLI in Vue](https://ej2.syncfusion.com/vue/documentation/common/syncfusion-cli)
+- [Syncfusion CLI in TypeScript](https://ej2.syncfusion.com/documentation/syncfusion-cli)
 
 ### .NET Platforms (`sfdotnet`)
 
-- [Syncfusion .NET CLI in .NET MAUI](https://help.syncfusion.com/maui/common/syncfusion-cli)
-- [Syncfusion .NET CLI in Blazor](https://help.syncfusion.com/blazor/common/syncfusion-cli)
-- [Syncfusion .NET CLI in WPF](https://help.syncfusion.com/wpf/common/syncfusion-cli)
-- [Syncfusion .NET CLI in Windows Forms](https://help.syncfusion.com/winforms/common/syncfusion-cli)
-- [Syncfusion .NET CLI in WinUI 3](https://help.syncfusion.com/winui/common/syncfusion-cli)
+- [Syncfusion .NET CLI in Blazor](https://blazor.syncfusion.com/documentation/dotnet-cli/overview)
+- [Syncfusion .NET CLI in Windows Forms](https://help.syncfusion.com/windowsforms/dotnet-cli/overview)
+- [Syncfusion .NET CLI in WinUI](https://help.syncfusion.com/winui/dotnet-cli/overview)
+- [Syncfusion .NET CLI in .NET MAUI](https://help.syncfusion.com/maui/dotnet-cli/overview)
 
 ## See also
 
