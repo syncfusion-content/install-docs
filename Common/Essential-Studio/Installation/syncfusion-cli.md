@@ -8,7 +8,7 @@ documentation: ug
 keywords: Syncfusion CLI, sf, sfdotnet, project creation, React, Angular, Vue, TypeScript, .NET MAUI, Blazor, WPF, WinForms, WinUI
 ---
 
-# Syncfusion® CLI
+# Syncfusion® CLI Overview
 
 The **Syncfusion<sup style="font-size:70%">&reg;</sup> CLI** is a command-line toolset for creating, configuring, and managing applications with Syncfusion<sup style="font-size:70%">&reg;</sup> components. You can scaffold projects, add components or packages, and apply themes. You can also configure AI tools and manage licenses from the terminal.
 
