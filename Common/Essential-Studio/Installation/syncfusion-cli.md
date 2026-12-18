@@ -5,7 +5,6 @@ description: Learn how to install, configure, and use the Syncfusion CLI to stre
 platform: common
 control: Essential Studio
 documentation: ug
-keywords: Syncfusion CLI, sf, sfdotnet, project creation, React, Angular, Vue, TypeScript, .NET MAUI, Blazor, WPF, WinForms, WinUI
 ---
 
 # Syncfusion® CLI Overview
