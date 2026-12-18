@@ -10,7 +10,7 @@ keywords: Syncfusion CLI, sf, sfdotnet, project creation, React, Angular, Vue, T
 
 # Syncfusion® CLI Overview
 
-The **Syncfusion<sup style="font-size:70%">&reg;</sup> CLI** is a command-line toolset for creating, configuring, and managing applications with Syncfusion<sup style="font-size:70%">&reg;</sup> components. You can scaffold projects, add components or packages, and apply themes. You can also configure AI tools and manage licenses from the terminal.
+The **Syncfusion<sup style="font-size:70%">&reg;</sup> CLI** is a command-line toolset for creating, configuring, and managing applications with Syncfusion<sup style="font-size:70%">&reg;</sup> components. Users can scaffold projects, add components or packages, and apply themes. They can also configure AI tools and manage licenses from the terminal.
 
 ## Key Benefits
 
@@ -38,14 +38,14 @@ Syncfusion<sup style="font-size:70%">&reg;</sup> CLI supports the following plat
 
 ## Prerequisites
 
-Before installing the Syncfusion<sup style="font-size:70%">&reg;</sup> CLI, ensure you have the following:
+Before installing the Syncfusion<sup style="font-size:70%">&reg;</sup> CLI, ensure the following prerequisites are met:
 
 - **For JavaScript platforms (`sf`)**: [Node.js](https://nodejs.org/en) 22.12 or later (Node.js 24 LTS recommended) and npm
-- **For .NET platforms (`sfdotnet`)**: A [.NET SDK](https://dotnet.microsoft.com/en-us/download) compatible with your target project and the required platform workloads
+- **For .NET platforms (`sfdotnet`)**: A [.NET SDK](https://dotnet.microsoft.com/en-us/download) compatible with the target project and the required platform workloads
 
 ## Installation
 
-Install the CLI tool that matches your target platform:
+Install the CLI tool that matches the target platform:
 
 ### JavaScript Platforms (`sf`)
 
