@@ -152,4 +152,7 @@ Set **Copy Local** to **True** for `Syncfusion.Licensing.dll` along with all oth
 
 Refer to this knowledge base articles to set [copy local](https://www.syncfusion.com/kb/4808/how-to-resolve-server-error-could-not-load-or-assembly-when-publishing-an-application) as true.
 
+## License Doctor skill
+
+Use the [Syncfusion License Doctor skill](license-doctor-skill.md) to diagnose licensing banners and watermarks, validate license keys, and identify project-level licensing issues across supported platforms.
 
