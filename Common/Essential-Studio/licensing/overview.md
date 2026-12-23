@@ -65,3 +65,4 @@ Starting with v31.1.17, if your application uses components from multiple editio
 * [How to Generate Syncfusion<sup style="font-size:70%">&reg;</sup> Essential Studio<sup style="font-size:70%">&reg;</sup> License Key](https://help.syncfusion.com/common/essential-studio/licensing/how-to-generate)
 * [How to Register Syncfusion<sup style="font-size:70%">&reg;</sup> License Key in the Application](https://help.syncfusion.com/common/essential-studio/licensing/how-to-register-in-an-application)
 * [Syncfusion<sup style="font-size:70%">&reg;</sup> Licensing Errors and Resolutions](licensing-errors.md)
+* [Diagnose Licensing Issues with the Syncfusion License Doctor Skill](license-doctor-skill.md)
