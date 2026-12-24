@@ -30,18 +30,16 @@ Our 30-day trial can be downloaded in two ways.
 
 ### Download Free Trial Setup
 
-1. Sign in to your Syncfusion<sup style="font-size:70%">&reg;</sup> account on the [Download Free Trial](https://www.syncfusion.com/downloads) page and select the product.
+1. Sign in to your Syncfusion<sup style="font-size:70%">&reg;</sup> account on the [Download Free Trial](https://www.syncfusion.com/downloads) page and select the product. Scroll to the bottom, where you can find **Get Offline Installer** option, once it is clicked, you will get the list of platforms.
 2. After completing the required form or logging in with your registered Syncfusion<sup style="font-size:70%">&reg;</sup> account, verify your email address if prompted, and download the trial installer from the confirmation page (as shown in the screenshot below).
 
    ![Trial confirmation page of Syncfusion Essential Studio](images/trial-confirmation.png)
    
 3. With a trial license, only the latest version's trial installer can be downloaded.
-4. Before the trial expires, you can download the trial installer at any time from your registered account's [Trials & Downloads](https://www.syncfusion.com/account/manage-trials/downloads) page (as shown in the screenshot below).
- 
+4. Before the trial expires, you can download the trial installer at any time from the [Trials & Downloads](https://www.syncfusion.com/account/manage-trials/downloads) page of your registered account.
+5. Click the **More Download Options** button to get the Essential Studio<sup style="font-size:70%">&reg;</sup> Product Offline trial installer, which is available in **EXE** and **ZIP** format.
+
    ![Trial downloads of Syncfusion Essential Studio](images/trial-download.png)
-
-5. Click the More Download Options (element 2 in the screenshot shown above) button to get the Essential Studio<sup style="font-size:70%">&reg;</sup> Product Offline trial installer, which is available in EXE and ZIP format.
-
    ![Offline trial installer of Syncfusion Essential Studio](images/start-trial-download-offline-installer.png)
 
 6. After downloading, the Syncfusion<sup style="font-size:70%">&reg;</sup> trial installer can be unlocked using either the trial unlock key or the Syncfusion<sup style="font-size:70%">&reg;</sup> registered login credential. More information on generating an unlock key can be found in [this](https://www.syncfusion.com/kb/8069/how-to-generate-unlock-key-for-essentials-studio-products) article.
@@ -73,15 +71,13 @@ You should initiate an evaluation if you have already obtained our components th
 1. Sign in to your Syncfusion<sup style="font-size:70%">&reg;</sup> account. The licensed products will be available on the [License & Downloads](https://www.syncfusion.com/account/downloads) page.
 2. You can view all the licenses (both active and expired) associated with your account.
 3. For Windows OS, EXE and ZIP formats are available for download. They are both offline installers.
+4. Click the **Download** (element 1 in the screenshot below) button to download the respective product's installer. The most recent version of the installer will be downloaded from this page. You can download other platform/add-on installers by going to **More Downloads Options** (element 3 in the screenshot below).
+	
+	![License and downloads of Syncfusion Essential Studio](images/license-download.png)
+	
+5. To download older version installers, go to [Downloads Older Versions](https://www.syncfusion.com/account/downloads/studio) (element 2 in the screenshot below).
 
-    ![License and downloads of Syncfusion Essential Studio](images/license-download.png)
-
-4. Click the Download (element 1 in the screenshot above) button to download the respective product's installer. The most recent version of the installer will be downloaded from this page.
-5. To download older version installers, go to [Downloads Older Versions](https://www.syncfusion.com/account/downloads/studio) (element 2 in the screenshot above).
-6. You can download other platform/add-on installers by going to More Downloads Options (element 3 in the screenshot above).
-
-	![Offline installer formats of Syncfusion Essential Studio](images/start-trial-download-offline-installer.png)
-
+	![License and downloads of Syncfusion Essential Studio](images/license-download1.png)
 
 ## Troubleshooting
 

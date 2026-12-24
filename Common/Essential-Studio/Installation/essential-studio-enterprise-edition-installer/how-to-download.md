@@ -13,10 +13,9 @@ documentation: ug
 2. You can get the most recent version of Essential Studio<sup style="font-size:70%">&reg;</sup> Installer [here](https://www.syncfusion.com/downloads/latest-version).
     ![Enterprise License and downloads of Syncfusion Essential Studio](images/Enterprise-license-and-download.PNG)
 
-3. Click the **More Download Options** button (shown in the screenshot above) to open the additional downloads page, then select **Offline Installer (ZIP)** to download the Essential Studio<sup style="font-size:70%">&reg;</sup> Enterprise Edition installer, which is provided in ZIP format. After the ZIP download completes, extract it to a local folder before running the installer. The extracted folder will contain the `syncfusionessentialstudiosetup_{version}.exe` used in the [installation steps](https://help.syncfusion.com/common/essential-studio/installation/essential-studio-enterprise-edition-installer/how-to-install).
+3. Click the **More Download Options** button (shown in the screenshot above) to open the Downloads page. The Downloads page shows the version and release date, with tabs for **Windows**, **macOS**, and **Linux**. Select the tab for your operating system.
 
-   ![License and downloads of Syncfusion Essential Studio](images/start-trial-download-enterprise-edition-installer.png)
-
-
+4. In the **Need individual product installers?** section at the bottom of the card, click **Show Installers**. This expands the list of individual product installers, from which you can download the offline ZIP files for the products in your license.
+	![ES Offline](images/ES Offline.PNG)
 
 You can also refer to the [**Enterprise Edition installer**](https://help.syncfusion.com/common/essential-studio/installation/essential-studio-enterprise-edition-installer/how-to-install) links for step-by-step installation guidelines.	
