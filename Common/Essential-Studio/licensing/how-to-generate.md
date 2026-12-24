@@ -25,7 +25,7 @@ I> * Syncfusion<sup style="font-size:70%">&reg;</sup> license keys are **version
   - **Essential Studio Rich Text Editor SDK**
   - **Essential Studio Diagram SDK**
   - **Essential Studio File Manager SDK**
-* **Starting from v31.1.17 (2025 Volume 3 release)**, Syncfusion<sup style="font-size:70%">&reg;</sup> introduced a new licensing model where license keys are generated **per product rather than per platform**, and the editions include:
+* **Starting from v31.1.17 (2025 Volume 3 release)**, Syncfusion<sup style="font-size:70%">&reg;</sup> introduced a new licensing model where license keys are generated **per edition rather than per platform**, and the editions include:
   - **Essential Studio UI Edition**
   - **Essential Studio Document SDK**
   - **Essential Studio PDF Viewer SDK**
@@ -64,9 +64,11 @@ You must generate license keys individually for each purchased edition or SDK.
 
 ![Multiple License Keys](licensing-images/multiple-keys_4.png)
 
+![Multiple License Keys](licensing-images/multiple-keys_5.png)
+
 **Example:**
-**1. UI Edition** → UI_LICENSE_KEY
-**2. PDF Viewer SDK** → PDF_VIEWER_SDK_KEY
+- UI Edition → UI_LICENSE_KEY
+- PDF Viewer SDK → PDF_VIEWER_SDK_KEY
 
 ## Claim License key
 
@@ -88,16 +90,9 @@ If you have a Syncfusion<sup style="font-size:70%">&reg;</sup> account associate
 
 ### Expired License
 
-If you have a Syncfusion<sup style="font-size:70%">&reg;</sup> account with an expired license, your license subscription must be renewed in order to obtain a valid license key for the latest Essential<sup style="font-size:70%">&reg;</sup> Studio<sup style="font-size:70%">&reg;</sup> version. Meanwhile, a temporary license key with a 5-day validity period will be generated.
+If you have a Syncfusion<sup style="font-size:70%">&reg;</sup> account with an expired license, your license subscription must be renewed in order to obtain a valid license key for the latest Essential<sup style="font-size:70%">&reg;</sup> Studio<sup style="font-size:70%">&reg;</sup> version. 
 
 ![Expired License](licensing-images/expired-license.png)
-
-### No Trial or No License or Expired trial
-
-A trial automatically starts and a key is issued. You can verify your work email address to unlock POC benefits, including personalized support, custom code samples, priority evaluation assistance, and up to 15 extra trial days.
-
-![Calim POC](licensing-images/poc_claim_license.png)
-![No Trial and No Licensed](licensing-images/notrial_nolicense.png)
 
 N> Refer to the [Usage and Features of Syncfusion Claim License Key Page](https://support.syncfusion.com/kb/article/18842/what-are-the-usage-and-features-of-syncfusion-claim-license-key-page#scenarios:) section for detailed instructions on claim license key process.
 

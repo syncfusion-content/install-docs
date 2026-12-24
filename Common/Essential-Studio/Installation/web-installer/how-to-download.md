@@ -30,15 +30,15 @@ N> With a trial license, only the latest version of the trial installer can be d
 
 ### Download Free Trial Setup
 
-1. Visit the [Download Free Trial](https://www.syncfusion.com/downloads) page.
+1. Visit the [Download Free Trial](https://www.syncfusion.com/account/downloads/studio/36_1_28?origin=getting-started) page. Scroll to the bottom, where you can find **Get Offline Installer** option, once it is clicked, you will get the list of platforms.
 2. Select the product (for example, **Syncfusion<sup style="font-size:70%">&reg;</sup> Essential Studio<sup style="font-size:70%">&reg;</sup>**) that you want to evaluate.
 3. Complete the required form or log in with your registered Syncfusion<sup style="font-size:70%">&reg;</sup> account to download the trial installer from the confirmation page (as shown in the screenshot below).
 
    ![Trial and downloads of Syncfusion Essential Studio](images/trial-confirmation.png)
 
 4. After downloading, the Syncfusion<sup style="font-size:70%">&reg;</sup> trial installer can be unlocked using either the trial unlock key or your Syncfusion<sup style="font-size:70%">&reg;</sup> registered login credentials. For more information on generating an unlock key, refer to [this](https://www.syncfusion.com/kb/8069/how-to-generate-unlock-key-for-essentials-studio-products) article. To learn how to use the unlock key in your application, refer to the [License Key generation](https://help.syncfusion.com/common/essential-studio/licensing/how-to-generate) help topic.
-5. Before the trial expires, you can download the trial installer at any time from your registered account's [Trials & Downloads](https://www.syncfusion.com/account/manage-trials/downloads) page (as shown in the screenshot below).
-6. Click the **Download** (element 1 in the screenshot below) button to get the Syncfusion<sup style="font-size:70%">&reg;</sup> Essential Studio<sup style="font-size:70%">&reg;</sup> web installer.
+5. Before the trial expires, you can download the trial installer at any time from your registered account's [Trials & Downloads](https://www.syncfusion.com/account/manage-trials/downloads) page.
+6. Click the **Download** button to get the Syncfusion<sup style="font-size:70%">&reg;</sup> Essential Studio<sup style="font-size:70%">&reg;</sup> web installer.
  
    ![Trial and downloads of Syncfusion Essential Studio](images/trial-download.png)
 
@@ -75,8 +75,9 @@ You should initiate an evaluation if you have already obtained our components th
 6. To download platform-specific or add-on installers, go to **More Downloads Options** (element 3 in the screenshot below).
    
     ![License and downloads of Syncfusion Essential Studio](images/license-download.png)
+    ![License and downloads of Syncfusion Essential Studio](images/license-download1.png)
 
-7. Click the **Download** button to get the Syncfusion<sup style="font-size:70%">&reg;</sup> Essential Studio<sup style="font-size:70%">&reg;</sup> web installer (as shown in the screenshot below).
+7. Under the **Need individual product installers?** section, click the **download** button in the Web installer column for the required product (as shown in the screenshot below).
    
    ![License and downloads of Syncfusion Essential Studio](images/start-trial-download-web-installer.png)
 
