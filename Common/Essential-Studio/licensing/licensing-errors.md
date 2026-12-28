@@ -174,4 +174,3 @@ Set **Copy Local** to **True** for `Syncfusion.Licensing.dll` along with all oth
 
 Refer to this knowledge base articles to set [copy local](https://www.syncfusion.com/kb/4808/how-to-resolve-server-error-could-not-load-or-assembly-when-publishing-an-application) as true.
 
-
