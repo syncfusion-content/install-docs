@@ -55,7 +55,7 @@ The following error message will be shown if the trial key has expired after 30 
 
 If the application is registered with a different version's license key, the following error message will pop up when launching the application. The license key version must match the installed Syncfusion version (for example, a v17.1.0.32 license cannot be used with v18.x assemblies). Refer to this [KB](https://www.syncfusion.com/kb/8976/how-to-generate-license-key-for-licensed-products) for help generating a version-specific key.
 
-**Error Message:** The registered Syncfusion® license key (v35.1.37) is invalid for the currently installed version (v36.1.28); please [claim a valid license key](https://www.syncfusion.com/account/claim-license-key) for version v##Requireversion.
+**Error Message:** The registered Syncfusion® license key (v35.1.37) is invalid for the currently installed version (v36.1.28); please [claim a valid license key](https://www.syncfusion.com/account/claim-license-key) for version (v36.1.28).
 
 ![License key not registered](licensing-images/version-mismatch.png)
 
