@@ -13,35 +13,57 @@ Licensing error popup is displayed with various messages under different circums
 
 ## Licensing errors 
 
-### License key not registered / Trial Expired
+### License key not registered
 
-The following error message will be shown if a Syncfusion<sup style="font-size:70%">&reg;</sup> license key has not been registered in your application or if the trial key has expired after 30 days.
+The following error message will be shown if a Syncfusion<sup style="font-size:70%">&reg;</sup> license key has not been registered in your application.
 
-**Error Message:** This application was built using a trial version of Syncfusion<sup style="font-size:70%">&reg;</sup> Essential Studio<sup style="font-size:70%">&reg;</sup>. You should include the valid license key to remove the license validation message permanently.
+**Error Message:** No valid Syncfusion® license key has been registered for this application. To remove this license validation message permanently, register a valid Syncfusion® license key. To claim and register a license key, [click here](https://www.syncfusion.com/account/claim-license-key).
 
-![License key not registered](licensing-images/new-licensing-alert.png)
+![License key not registered](licensing-images/licensing-alert.png)
 
 **Solution:** 
 
-* Generate a valid license key from here [Licensed users](https://www.syncfusion.com/account/downloads) or [Trial users](https://www.syncfusion.com/account/manage-trials/downloads) for a specific version and platform or License keys can also be generated from the Claim License Key page by clicking the **"Claim License"** button click from Syncfusion<sup style="font-size:70%">&reg;</sup> licensing warning message. Refer to this [help topic](https://help.syncfusion.com/common/essential-studio/licensing/how-to-generate#Claim-License-Key) for more details.
+* Generate a valid license key from here [Licensed users](https://www.syncfusion.com/account/downloads) or [Trial users](https://www.syncfusion.com/account/manage-trials/downloads) for a specific version and platform.
 
 * In your application, register the generated license key. Please refer to this [help topic](https://help.syncfusion.com/common/essential-studio/licensing/how-to-register-in-an-application) for information on registering the license key.
 
 ### Invalid key
 
-If the application is registered with an invalid key, a different version of the license key, or a different platform's license key, the following error message will pop up when launching the application. In newer versions, the **Platform Mismatch** and **Version Mismatch** errors described in the older versions section may also surface with similar wording.
+If the application is registered with an invalid key, a different version of the license key, or a different platform's license key, the following error message will pop up when launching the application.
 
-**Error Message:** The included Syncfusion<sup style="font-size:70%">&reg;</sup> license key is invalid.
+**Error Message:** The registered Syncfusion® license key is invalid. Please verify that you have entered the correct license key or claim a new license key, [click here](https://www.syncfusion.com/account/claim-license-key).
 
-![License key not registered](licensing-images/new-invalid-key.png)
+![License key not registered](licensing-images/invalid-key.png)
 
 **Solution:**
 
-* Generate a valid license key from here [Licensed users](https://www.syncfusion.com/account/downloads) or [Trial users](https://www.syncfusion.com/account/manage-trials/downloads) for a specific version and platform or License keys can also be generated from the Claim License Key page by clicking the **"Claim License"** button click from Syncfusion<sup style="font-size:70%">&reg;</sup> licensing warning message. Refer to this [help topic](https://help.syncfusion.com/common/essential-studio/licensing/how-to-generate#Claim-License-Key) for more details..
+* Generate a valid license key from here [Licensed users](https://www.syncfusion.com/account/downloads) or [Trial users](https://www.syncfusion.com/account/manage-trials/downloads) for a specific version and platform.
 
 * In your application, register the generated license key. Please refer to this [help topic](https://help.syncfusion.com/common/essential-studio/licensing/how-to-register-in-an-application) for information on registering the license key.
 
-Refer to the license key [generation](https://help.syncfusion.com/common/essential-studio/licensing/how-to-generate) and [registration](https://help.syncfusion.com/common/essential-studio/licensing/how-to-register-in-an-application) topic.
+### Trial Expired
+
+The following error message will be shown if the trial key has expired after 30 days.
+
+**Error Message:** The registered Syncfusion® license key has expired and is no longer valid. Please renew your license and register a valid license key.
+
+![License key not registered](licensing-images/trial-expired.png)
+
+**Solution:** Purchase from [here](https://www.syncfusion.com/sales/products) to get a valid Syncfusion<sup style="font-size:70%">&reg;</sup> license.
+
+### Version Mismatch
+
+If the application is registered with a different version's license key, the following error message will pop up when launching the application. The license key version must match the installed Syncfusion version (for example, a v17.1.0.32 license cannot be used with v18.x assemblies). Refer to this [KB](https://www.syncfusion.com/kb/8976/how-to-generate-license-key-for-licensed-products) for help generating a version-specific key.
+
+**Error Message:** The registered Syncfusion® license key (v35.1.37) is invalid for the currently installed version (v36.1.28); please [claim a valid license key](https://www.syncfusion.com/account/claim-license-key) for version (v36.1.28).
+
+![License key not registered](licensing-images/version-mismatch.png)
+
+**Solution:**
+
+* Generate a valid license key from here [Licensed users](https://www.syncfusion.com/account/downloads) or [Trial users](https://www.syncfusion.com/account/manage-trials/downloads) for a specific version and platform. Kindly follow the [KB](https://www.syncfusion.com/kb/8976/how-to-generate-license-key-for-licensed-products) to generate license key.
+
+* In your application, register the generated license key. Please refer to this [help topic](https://help.syncfusion.com/common/essential-studio/licensing/how-to-register-in-an-application) for information on registering the license key.
 
 ## Licensing errors from version 16.2.0* to 20.3.0*
 
