@@ -17,7 +17,7 @@ Licensing error popup is displayed with various messages under different circums
 
 The following error message will be shown if a Syncfusion<sup style="font-size:70%">&reg;</sup> license key has not been registered in your application.
 
-**Error Message:** No valid Syncfusion® license key has been registered for this application. To remove this license validation message permanently, register a valid Syncfusion® license key. To claim and register a license key, [click here](https://www.syncfusion.com/account/claim-license-key).
+**Error Message:** No valid Syncfusion® license key has been registered for this application. To remove this license validation message permanently, register a valid Syncfusion® license key. To claim and register a license key,[click here](https://www.syncfusion.com/account/claim-license-key).
 
 ![License key not registered](licensing-images/licensing-alert.png)
 
@@ -31,7 +31,7 @@ The following error message will be shown if a Syncfusion<sup style="font-size:7
 
 If the application is registered with an invalid key, a different version of the license key, or a different platform's license key, the following error message will pop up when launching the application.
 
-**Error Message:** The registered Syncfusion® license key is invalid. Please verify that you have entered the correct license key or claim a new license key, [click here](https://www.syncfusion.com/account/claim-license-key).
+**Error Message:** The registered Syncfusion® license key is invalid. Please verify that you have entered the correct license key or claim a new license key,[click here](https://www.syncfusion.com/account/claim-license-key).
 
 ![License key not registered](licensing-images/invalid-key.png)
 
@@ -55,7 +55,7 @@ The following error message will be shown if the trial key has expired after 30 
 
 If the application is registered with a different version's license key, the following error message will pop up when launching the application. The license key version must match the installed Syncfusion version (for example, a v17.1.0.32 license cannot be used with v18.x assemblies). Refer to this [KB](https://www.syncfusion.com/kb/8976/how-to-generate-license-key-for-licensed-products) for help generating a version-specific key.
 
-**Error Message:** The registered Syncfusion® license key (v35.1.37) is invalid for the currently installed version (v36.1.28); please [claim a valid license key](https://www.syncfusion.com/account/claim-license-key) for version (v36.1.28).
+**Error Message:** The registered Syncfusion® license key (v36.\*.\*) is invalid for the currently installed version (v35.1.28); please [claim a valid license key](https://www.syncfusion.com/account/claim-license-key) for version v35.1.28.
 
 ![License key not registered](licensing-images/version-mismatch.png)
 
@@ -173,5 +173,4 @@ Set **Copy Local** to **True** for `Syncfusion.Licensing.dll` along with all oth
 ![Output folder](licensing-images/OutputFolder.png)
 
 Refer to this knowledge base articles to set [copy local](https://www.syncfusion.com/kb/4808/how-to-resolve-server-error-could-not-load-or-assembly-when-publishing-an-application) as true.
-
 
