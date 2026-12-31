@@ -68,6 +68,20 @@ N> * This feature is available only for the following Syncfusion<sup style="font
 * When using standalone UI SDK controls (34.1.29 or later), set platform to one of the following: SchedulerSDK, GanttSDK, DiagramSDK, RichTextEditorSDK, GridSDK, ChartSDK, FileManagerSDK.
 * When using the PPTX Editor SDK control (35.2.12 or later), set platform to PPTXEditorSDK.
 
+## Validate the License Key on Linux
+
+To validate a license key on Linux, run `LicenseKeyValidatorConsole.dll` from the `linux` folder of the extracted [LicenseKeyValidator](https://s3.amazonaws.com/files2.syncfusion.com/Installs/LicenseKeyValidation/LicenseKeyValidator.zip) package using the `dotnet` command.
+
+Open a terminal or command prompt and run the following command, replacing the DLL path, platform, version, and license key with your values:
+
+{% tabs %}
+{% highlight bash tabtitle="Linux" %}
+dotnet "/path/to/linux/LicenseKeyValidatorConsole.dll" /platform:WPF /version:36.1.28 /licensekey:"Your license key"
+{% endhighlight %}
+{% endtabs %}
+
+The command outputs the validation result directly in the terminal.
+
 ## Azure Pipelines (YAML)
 
 * Create a new [User-defined Variable](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/variables?view=azure-devops&tabs=yaml%2Cbatch#user-defined-variables) named `LICENSE_VALIDATION` in the Azure Pipeline. Use the path of the LicenseKeyValidation.ps1 script file as a value (e.g., D:\LicenseKeyValidator\LicenseKeyValidation.ps1).
